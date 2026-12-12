@@ -1,0 +1,62 @@
+/* Desain Mandiri Tanpa Perlu Internet */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #f8f9fa; color: #212529; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* Navbar Atas (Menu Berjajar ke Samping) */
+nav, .navbar, header {
+    background-color: #ffffff;
+    padding: 15px 5%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+.navbar-brand { font-size: 20px; font-weight: 700; color: #198754; display: flex; align-items: center; gap: 8px; }
+.navbar-nav, nav ul { display: flex; flex-direction: row; align-items: center; gap: 10px; margin: 0; padding: 0; }
+.nav-link, nav a { padding: 8px 16px; border-radius: 8px; font-size: 14px; font-weight: 500; color: #475569; display: inline-block; }
+.nav-link:hover, nav a:hover { background-color: #f1f5f9; color: #198754; }
+
+/* Tombol Menu Hijau yang Aktif */
+.nav-link.active, nav a.active, .bg-success {
+    background-color: #198754 !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    width: auto !important;
+    display: inline-block !important;
+}
+
+/* Tombol Login Hitam */
+.btn-dark { background-color: #212529; color: #ffffff !important; padding: 8px 18px; border-radius: 8px; font-size: 14px; font-weight: 500; display: inline-block; }
+
+/* Kotak Banner Biru */
+.bg-primary {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%) !important;
+    color: #ffffff !important;
+    border-radius: 16px;
+    padding: 40px 45px;
+    margin: 25px 5%;
+    box-shadow: 0 8px 20px rgba(13, 110, 253, 0.15);
+}
+.bg-primary h1, .bg-primary h2 { font-size: 32px; margin-bottom: 10px; }
+.bg-primary p { color: #e0f2fe; font-size: 15px; margin-bottom: 20px; }
+
+/* Tombol Putih di dalam Banner Biru */
+.btn-light { background-color: #ffffff; color: #0d6efd !important; padding: 9px 18px; border-radius: 8px; font-weight: 600; font-size: 14px; display: inline-block; margin-right: 8px; }
+.btn-outline-light { border: 1px solid #ffffff; color: #ffffff !important; padding: 9px 18px; border-radius: 8px; font-size: 14px; display: inline-block; }
+
+/* Konten & Kartu */
+.container, .container-fluid { max-width: 1280px; margin: 0 auto; padding: 20px 5%; }
+.row { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 20px; }
+.col-md-4 { flex: 1; min-width: 260px; }
+.card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 2px 6px rgba(0,0,0,0.02); }
+.text-center { text-align: center; }
+.text-muted { color: #64748b; font-size: 14px; }
+.mb-3 { margin-bottom: 16px; }
+.mb-4 { margin-bottom: 24px; }
+
+/* Footer Bawah */
+footer { background-color: #0f172a; color: #cbd5e1; padding: 40px 5%; margin-top: 50px; }
